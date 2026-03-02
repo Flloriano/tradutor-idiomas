@@ -1,0 +1,88 @@
+/* * server como reset para zerar*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: url("/img/mapa.jpg");
+    background-size: cover; /*Cover é cobrir - cobre todo o tamanho descoberto*/
+    background-position: center;
+    height: 100vh; /*vh é a altura da tela toda*/
+    display: flex; /*flexivel*/
+    align-items: center; /*alinha no centro vertical*/
+    justify-content: center; /*alinha no centro horizontal*/
+}
+
+.caixa-maior {
+    background-color: #000000f2;
+    width: 450px;
+    border-radius: 25px;
+    padding: 20px;
+}
+
+.input-texto {
+    width: 100%;
+    height: 100px;
+    border: none;
+    outline: none; /* sem borda ao clicar*/
+    background-color: #ffffff1a;
+    border-radius: 15px;
+    color: #ffffff;
+    font-size: 16px;
+    padding: 15px;
+}
+
+.idioma {
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    padding: 10px;
+    background-color: #ffffff1a;
+    color: #575656;
+}
+
+button {
+    border: none;
+    padding: 10px;
+    background-color: #ffffff1a;
+    border-radius: 50%;
+    cursor: pointer; /* Coloca a mãozinha*/
+}
+
+.controle {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Criar espaçamento entre todos os itens automáticamente*/
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.resultado {
+    padding: 15px;
+    background-color: #ffffff1a;
+    border-radius: 15px;
+}
+
+.titulo-traducao {
+    color: #ffffff99;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.traducao {
+    color: #ffffff;
+    font-size: 18px;
+}
+/*
+Para dominar o CSS Dominar;
+
+Seletor - p, button, ... 
+Propriedade - color, height, width...
+Valor - red, 20px....
+*/
+
